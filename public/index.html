@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Network Eclipse — Заявка</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-badge">The Network Eclipse</div>
+      <h1>Стань частью сети</h1>
+      <p>Оставь заявку, и мы пригласим тебя в закрытую экосистему проекта.</p>
+      <div class="hero-link">
+        <span>Сайт проекта</span>
+        <a href="http://localhost:3000" target="_blank" rel="noopener">http://localhost:3000</a>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <form id="applicationForm" class="application-form">
+        <div class="form-grid">
+          <label>
+            Имя и никнейм
+            <input type="text" name="name" placeholder="Иван / Eclipse#1234" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" placeholder="example@mail.com" required />
+          </label>
+
+          <label>
+            Telegram
+            <input type="text" name="telegram" placeholder="@username или username" required />
+          </label>
+
+          <label>
+            Роль в сети
+            <select name="role" required>
+              <option value="">Выберите роль</option>
+              <option value="Участник">Участник</option>
+              <option value="Организатор">Организатор</option>
+              <option value="Модератор">Модератор</option>
+              <option value="Другое">Другое</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="full-width">
+          Почему вы хотите присоединиться?
+          <textarea name="motivation" rows="6" placeholder="Расскажите о своих навыках, мотивации и целях." required></textarea>
+        </label>
+
+        <button type="submit">Отправить заявку</button>
+        <p id="formMessage" class="message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

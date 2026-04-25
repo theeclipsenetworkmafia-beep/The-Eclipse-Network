@@ -1,0 +1,12 @@
+{
+  "name": "the-eclipse-network-application-site",
+  "version": "1.0.0",
+  "description": "A simple application intake website for The Network Eclipse.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4"
+  }
+}
